@@ -34,3 +34,8 @@ Github-Flow 전략을 사용한다.
 
 - 참고
   - https://jamie95.tistory.com/99 (객체지향 생활 체조 원칙 9가지)
+
+## Coding convention
+- [google java convention](https://google.github.io/styleguide/javaguide.html) 사용.
+- indent size 2 -> 4 변경.
+- tab width 2 -> 4 변경.
